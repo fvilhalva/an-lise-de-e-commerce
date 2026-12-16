@@ -20,7 +20,6 @@ SELLERS_DATASET = _DATA_DIR / "archive" / "olist_sellers_dataset.csv"
 PRODUCT_CATEGORY_NAME_TRANSLATION = _DATA_DIR / "archive" / "product_category_name_translation.csv"
 
 
-
 def carregar_dados():
     customers = pd.read_csv(CUSTOMERS, sep=",")
     geolocation = pd.read_csv(GEOLOCATION, sep=",")
