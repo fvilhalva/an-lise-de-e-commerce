@@ -2,6 +2,9 @@ from pathlib import Path
 from sqlalchemy import create_engine # type: ignore
 import pandas as pd
 import os
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 _BASE_DIR = Path(__file__).parent.parent
